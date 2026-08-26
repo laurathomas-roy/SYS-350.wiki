@@ -11,3 +11,7 @@ Terraform can be utilized to create readable configuration files for use within 
 3. Apply! Terraform will lastly perform the plan in order and properly utilize resources to not run into any issues with scaling. The example given in the documentation is "if you update the properties of a VPC and change the number of virtual machines in that VPC, Terraform will recreate the VPC before scaling the virtual machines."
 
 ![terraform steps](https://github.com/user-attachments/assets/4d763948-e741-4d65-8a8c-92ad8ce37530)
+
+## Benefits of Terraform
+
+- Managing Infrastructure: 
