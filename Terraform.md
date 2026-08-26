@@ -14,4 +14,4 @@ Terraform can be utilized to create readable configuration files for use within 
 
 ## Benefits of Terraform
 
-- Managing Infrastructure: 
+- Managing Infrastructure: This includes such things like plugins for Terraform, either created 
