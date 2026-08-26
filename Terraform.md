@@ -14,4 +14,5 @@ Terraform can be utilized to create readable configuration files for use within 
 
 ## Benefits of Terraform
 
-- Managing Infrastructure: This includes such things like plugins for Terraform, either created 
+- Managing Infrastructure: This includes such things like plugins for Terraform, either created by providers or yourself! These can be used to quickly deploy common infrastructure configurations.
+- Tracking Infrastructure: On top of managing infrastructure, Terraform can also track it through a [state](https://developer.hashicorp.com/terraform/language/state) file. This file keeps track of the resources to map to the configuration and metadata. It uses this state to determine what changes should be made to the infrastructure. 
