@@ -128,6 +128,5 @@ First, I downloaded the Ubuntu Server 22.04 ISO:
 
 Then, I created the Ubuntu VM:
 
-<img width="729" height="183" alt="image" src="https://github.com/user-attachments/assets/414f2189-9d01-4df7-9b5f-f5a960eb260b" />
-
+![alt](https://github.com/user-attachments/assets/414f2189-9d01-4df7-9b5f-f5a960eb260b)
 
