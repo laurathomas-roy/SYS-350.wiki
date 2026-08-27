@@ -130,3 +130,21 @@ Then, I created the Ubuntu VM:
 
 ![alt](https://github.com/user-attachments/assets/414f2189-9d01-4df7-9b5f-f5a960eb260b)
 
+### Graphics and Console Options
+There are several graphics backends that are supported by `virt-install`.
+
+- **VNC**: Default, connects on port 5900+, allows for remove access via VNC clients
+- **SPICE**: Better performance for graphical desktops w/ audio support, USB redirection, encryption
+- **Serial console**: Text-only, good for headless servers. Configured w/ `--graphics none --serial pty --console pty`
+
+### Common Pitfalls
+- Forgetting to specify `format=qcow2` in the `--disk` option defaults to raw format, which cannot use snapshots.
+- Not including the VirtIO driver ISO when creating Windows VMs results in missing disk and network during installation.
+- Using `--network default` creates a NAT network, which may not be suitable for production-like environments.
+- Insufficient RAM or disk space causes the installation to fail or the VM to perform poorly.
+- Not checking `os-variant` values with `osinfo-query os` may result in suboptimal default configurations.
+
+## Virtual Hardware
+### VirtIO: Paravirtualized Devices
+
+VirtIO is a standardized interface for virtual devices that enables paravirtualization. Instead of emulating real hardware (which requires the guest to use generic drivers and introduces translation overhead), VirtIO provides a simplified, shared-memory communication mechanism between the guest and the hypervisor. The guest uses VirtIO-aware drivers that know they are running in a virtual environment and can communicate efficiently with the host.
