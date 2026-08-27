@@ -116,3 +116,18 @@ Below are commands for autostarting, disabling autostart, and checking the autos
 `virsh list --all --autostart`
 > Check autostart status for all VMs
 
+## Creating VMs with virt-install
+`virt-install` is the command-line tool for creating new virtual machines. It generates the appropriate libvirt XML definition and launches the installation process.
+
+![alt](https://github.com/user-attachments/assets/d8a2756b-62c8-452f-8c2b-13e5e193a515)
+
+### Creating a Linux VM
+First, I downloaded the Ubuntu Server 22.04 ISO:
+
+![alt](https://github.com/user-attachments/assets/5ac79574-aa12-4a1a-9967-ca9e09879505)
+
+Then, I created the Ubuntu VM:
+
+<img width="729" height="183" alt="image" src="https://github.com/user-attachments/assets/414f2189-9d01-4df7-9b5f-f5a960eb260b" />
+
+
