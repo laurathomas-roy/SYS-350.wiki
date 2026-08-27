@@ -69,20 +69,50 @@ I used the following commands to enable nested virtualization on a KVM host:
 > list all VMs (running and stopped)
 
 `virsh start ubuntu-server`
-
 > start a VM
 
 `virsh shutdown ubuntu-server`
-
 > graceful shutdown (sends ACPI signal, waits for guest OS to shut down)
 
 `virsh destroy ubuntu-server`
-
 > force stop (equivalent to pulling the power cord)
 
 `virsh suspend ubuntu-server`
-
 > suspend (pause, state saved to memory)
 
 `virsh resume ubuntu-server`
 > resume from suspend
+
+### VM Definitions with dumpxml and define
+
+In libvirt, every VM is described by XML definitions. It defines the VM's name, CPU count, disk devices, network interfaces, graphics settings, etc. `dumpxml` exports the definitions, and `define` imports it.
+
+`virsh dumpxml ubuntu-server > ubuntu-server.xml`
+> Export VM definition to XML file
+
+`virsh define ubuntu-server.xml`
+> Define a VM from XML (creates the VM without starting it)
+
+`virsh undefine ubuntu-server`
+> Undefine a VM (removes definition, does not affect disk images)
+
+`virsh edit ubuntu-server`
+> Edit VM definition in place
+
+### Console Access 
+To connect to a VMs serial console, the command `virsh console` can be used.
+
+![alt](https://github.com/user-attachments/assets/f2ed4520-674b-4fce-aad9-8f775f41c83b)
+
+### Autostart Configuration
+Below are commands for autostarting, disabling autostart, and checking the autostart status for a VM:
+
+`virsh autostart ubuntu-server`
+> Enable autostart for a VM
+
+`virsh autostart --disable ubuntu-server`
+> Disable autostart
+
+`virsh list --all --autostart`
+> Check autostart status for all VMs
+
