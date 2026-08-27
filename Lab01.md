@@ -130,6 +130,8 @@ Then, I created the Ubuntu VM:
 
 ![alt](https://github.com/user-attachments/assets/99b41f2b-b95a-40df-8852-959b626493dc)
 
+![alt](https://github.com/user-attachments/assets/9ed27d23-afad-4231-901d-1c0216e3f475)
+
 ### Graphics and Console Options
 There are several graphics backends that are supported by `virt-install`.
 
@@ -148,3 +150,8 @@ There are several graphics backends that are supported by `virt-install`.
 ### VirtIO: Paravirtualized Devices
 
 VirtIO is a standardized interface for virtual devices that enables paravirtualization. Instead of emulating real hardware (which requires the guest to use generic drivers and introduces translation overhead), VirtIO provides a simplified, shared-memory communication mechanism between the guest and the hypervisor. The guest uses VirtIO-aware drivers that know they are running in a virtual environment and can communicate efficiently with the host.
+
+### VirtIO Device Types
+
+![alt](https://github.com/user-attachments/assets/8df7588f-4ef6-4c17-8b33-3aca757f8dbf)
+
