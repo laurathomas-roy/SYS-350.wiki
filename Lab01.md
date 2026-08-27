@@ -41,15 +41,15 @@ Nested virtualization allows you to run KVM inside a VM. This course uses nested
 
 I used the following commands to enable nested virtualization on a KVM host:
 
-<img width="621" height="38" alt="image" src="https://github.com/user-attachments/assets/5f3df67d-9b3d-4c21-ae29-a30556ef1802" />
+![alt](https://github.com/user-attachments/assets/5f3df67d-9b3d-4c21-ae29-a30556ef1802)
 
 > checks current nested virtualization status (currently enabled)
 
-<img width="525" height="39" alt="image" src="https://github.com/user-attachments/assets/3e6519de-178a-48f7-a2ca-5ad620e61776" />
+![alt](https://github.com/user-attachments/assets/3e6519de-178a-48f7-a2ca-5ad620e61776)
 
 > enables nested virtualization temporarily (not sure if necessary since it is already enabled for me)
 
-<img width="914" height="38" alt="image" src="https://github.com/user-attachments/assets/c85494d9-4187-4a54-9c35-d103fb529ee3" />
+![alt](https://github.com/user-attachments/assets/c85494d9-4187-4a54-9c35-d103fb529ee3)
 
 > make change persistent
 
@@ -59,4 +59,30 @@ I used the following commands to enable nested virtualization on a KVM host:
 
 ### VM Lifecycle Commands
 
+`virsh list --all`
 
+     Id   Name           State
+    ------------------------------
+     1    ubuntu-server  running
+     2    win-server     shut off
+
+> list all VMs (running and stopped)
+
+`virsh start ubuntu-server`
+
+> start a VM
+
+`virsh shutdown ubuntu-server`
+
+> graceful shutdown (sends ACPI signal, waits for guest OS to shut down)
+
+`virsh destroy ubuntu-server`
+
+> force stop (equivalent to pulling the power cord)
+
+`virsh suspend ubuntu-server`
+
+> suspend (pause, state saved to memory)
+
+`virsh resume ubuntu-server`
+> resume from suspend
