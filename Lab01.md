@@ -130,6 +130,8 @@ Then, I created the Ubuntu VM:
 
 ![alt](https://github.com/user-attachments/assets/99b41f2b-b95a-40df-8852-959b626493dc)
 
+After it was created, I needed to continue installation from Cockpit. I did this by navigating to `https://myServerIP:9090` and logged in with my cncs-sysadmin credentials. I followed default installation of Ubuntu, and then my VM was ready!
+
 ![alt](https://github.com/user-attachments/assets/9ed27d23-afad-4231-901d-1c0216e3f475)
 
 ### Graphics and Console Options
@@ -155,3 +157,33 @@ VirtIO is a standardized interface for virtual devices that enables paravirtuali
 
 ![alt](https://github.com/user-attachments/assets/8df7588f-4ef6-4c17-8b33-3aca757f8dbf)
 
+### Disk Formats: qcow2 vs raw
+The different disk formats determine how the VMs virtual disk is stored on the host file system:
+
+![alt](https://github.com/user-attachments/assets/6c61ca67-bf31-4e58-bad6-5cd19ccccedf)
+
+### Copy-on-Write and Snapshots
+As mentioned above, qcow2 uses copy-on-write, or COW, to allocate disk blocks when the guest first writes to them, meaning a 40GB vdisk could initially only occupy a few hundred MB on the host!
+
+Snapshots capture the state of a qcow2 disk at a certain place in time, creating a new file that stores only changes that occur after the snapshot is taken.
+
+Lets take a snapshot of a running VMs disk (SHUT DOWN VM!):
+
+![alt](https://github.com/user-attachments/assets/0a971807-c033-440d-93e9-e4bf44f25ded)
+
+### Disk Resizing
+To resize the virtual disk, I can use the following commands:
+
+![alt](https://github.com/user-attachments/assets/e7c4fad9-0ad7-4527-9572-591aafa71642)
+
+## Linux Network Bridging
+A network bridge operates at Layer 2 and functions like a software switch. It learns MAC addresses from devices connected to its ports and forwards frames to the appropriate ports. With KVM, bridges allow VMs to connect directly to the physical network, allowing them to have their own IP addresses on the same subnet as my host!
+
+### Security Considerations
+With bridged networking, VMs are directly accessible from the physical network:
+- VMs recieve IP addresses from the same DHCP server as physical machines
+- VMs can communicate with one another without passing through the host firewall
+- The host firewall doesn't automatically filter through bridge traffic. This can be accomplished via `bridge-nf-call-iptables`.
+
+## libvirt Virtual Networks
+### Network Types Overview
