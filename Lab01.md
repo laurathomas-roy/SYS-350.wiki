@@ -25,3 +25,38 @@ Next, I added my user to the libvirt group:
 
 ![pic2](https://github.com/user-attachments/assets/467fa018-e0db-4a8e-be59-d65c39a9a315)
 
+Lastly, I started/enabled the libvirtd service and verified its installation:
+
+![pic3](https://github.com/user-attachments/assets/34b301d3-a489-413f-a712-bce485d8a233)
+
+### Verification Commands
+
+To check that KVM is functioning properly, I ran the following commands:
+
+![pic4](https://github.com/user-attachments/assets/b025f470-9fda-4cca-9b10-66f6c83e744e)
+
+### Nested Virtualization
+
+Nested virtualization allows you to run KVM inside a VM. This course uses nested virtualization so each we can run our own hypervisor environments within a single physical host or cloud instance.
+
+I used the following commands to enable nested virtualization on a KVM host:
+
+<img width="621" height="38" alt="image" src="https://github.com/user-attachments/assets/5f3df67d-9b3d-4c21-ae29-a30556ef1802" />
+
+> checks current nested virtualization status (currently enabled)
+
+<img width="525" height="39" alt="image" src="https://github.com/user-attachments/assets/3e6519de-178a-48f7-a2ca-5ad620e61776" />
+
+> enables nested virtualization temporarily (not sure if necessary since it is already enabled for me)
+
+<img width="914" height="38" alt="image" src="https://github.com/user-attachments/assets/c85494d9-4187-4a54-9c35-d103fb529ee3" />
+
+> make change persistent
+
+## Managing VMs with virsh
+
+`virsh` is the command-line tool used for managing VMs through libvirt. It communicates with the `libvirtd` daemon, controlling VM lifecycles, configuration modifications, and virtual resource management. Utilization of virsh requires libvirt to be running with proper user access (libvirt group).
+
+### VM Lifecycle Commands
+
+
