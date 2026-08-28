@@ -264,3 +264,8 @@ Lastly, I stopped and removed all services, including volumes:
 
 ![alt](https://github.com/user-attachments/assets/d062a86b-5bec-441a-a0f8-aa882df8d905)
 
+**this concludes my work for the module!**
+
+## Notes/Reflection
+- I liked the format of this module! I thought it was incredibly helpful to incorporate information about the topics I was going to apply intertwined with the lab. However, this made it a bit difficult at times for me to distinguish what work I should be doing vs. what I should just be reading.
+- I learned a LOT from this module, which makes sense since it was very introductory. I want to try and learn more about some of the hardware terminology that didn't stick in my brain right away, like VNC/QCOW2/KVM.
