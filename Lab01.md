@@ -171,6 +171,8 @@ Lets take a snapshot of a running VMs disk (SHUT DOWN VM!):
 
 ![alt](https://github.com/user-attachments/assets/0a971807-c033-440d-93e9-e4bf44f25ded)
 
+![alt](https://github.com/user-attachments/assets/26f10cb6-d855-455a-a9bb-bb190775386f)
+
 ### Disk Resizing
 To resize the virtual disk, I can use the following commands:
 
@@ -187,3 +189,56 @@ With bridged networking, VMs are directly accessible from the physical network:
 
 ## libvirt Virtual Networks
 ### Network Types Overview
+
+**NAT Network**:
+- Guests get private IPs (e.g., 192.168.122.x)
+- Outbound traffic via masquerade/SNAT
+- External hosts cannot initiate connections to guests
+- Default libvirt network type
+- Good for isolated lab environments
+
+**Routed Network**:
+- Host acts as router between guest/physical network
+- Guest IP are visible to external hosts
+- Requires routing config on the physical network
+- Good for multi-subnet lab topologies
+
+**Isolated Network**:
+- No NAT/routing, no forwarding
+- Guests can only communicate with one another
+- No connectivity to host/external networks
+- Useful for testing network services in isolation
+
+**Bridge Mode (macvtap)**:
+- Direct connection to physical network via macvtap
+- No bridge interface required
+- Guest appears as separate MAC on physical network
+- Limitation: host and guest cannot communicate directly
+
+### Network XML Definitions
+Each libvirt network is defined by an XML config file:
+
+![alt](https://github.com/user-attachments/assets/b317b287-8193-4458-81b6-88302ddef90d)
+
+## Docker Fundamentals
+### Essential Docker Commands
+To utilize docker, I first installed it: `sudo apt install docker.io`. Next, I pulled an nginx image from a registry and ran the container:
+
+![alt](https://github.com/user-attachments/assets/9a4688b9-2102-4101-86a5-78fc79b57eb0)
+
+Next, I listed running containers, as well as listed all containers:
+
+![alt](https://github.com/user-attachments/assets/72772b40-3cea-4946-98ae-d9f165607cab)
+
+I viewed container logs: 
+
+![alt](https://github.com/user-attachments/assets/78a9d71c-834e-4efc-a85b-64449df8ec8b)
+
+Next, I executed in my running container:
+
+![alt](https://github.com/user-attachments/assets/8ccf4dfe-7bcd-40f7-896d-b8a519d06e6d)
+
+Lastly, I stopped and removed my container, and removed the image:
+
+![alt](https://github.com/user-attachments/assets/da0351d9-7bcd-4ec8-be14-1eca95230430)
+
