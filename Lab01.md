@@ -242,3 +242,24 @@ Lastly, I stopped and removed my container, and removed the image:
 
 ![alt](https://github.com/user-attachments/assets/da0351d9-7bcd-4ec8-be14-1eca95230430)
 
+### Docker Compose
+Docker Compose defines and runs multi-container applications using a YAML file. It manages the lifecycle of all containers as a single unit, handling networking, volumes, and dependencies.
+
+To test out docker compose, I redownloaded the nginx image and created my docker-compose yml file as such:
+
+![alt](https://github.com/user-attachments/assets/f96cd1cc-33f3-444c-a222-6292e6ec182a)
+
+I then started the services defined in docker-compose.yml:
+
+![alt](https://github.com/user-attachments/assets/59036bc4-dae1-41f0-85e0-ef1a12c5d757)
+
+> note: I had to install the docker-compose package prior to using docker-compose!
+
+I was able to view the running services and view logs for all services:
+
+![alt](https://github.com/user-attachments/assets/ee558236-32c0-4d3e-90ca-1e840f999a6b)
+
+Lastly, I stopped and removed all services, including volumes:
+
+![alt](https://github.com/user-attachments/assets/d062a86b-5bec-441a-a0f8-aa882df8d905)
+
