@@ -203,3 +203,9 @@ override.tf.json
 ```
 
 ### Version Control w/ Git
+
+To end, I made sure to link my Github repository to my local machine. With this, I can commit my .tf files to my repo for safe keeping.
+
+<img width="647" height="287" alt="image" src="https://github.com/user-attachments/assets/e3b5174f-2bdc-4100-a0b1-b1998ccf234f" />
+
+**This concludes my work for this lab!**
