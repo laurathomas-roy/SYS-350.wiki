@@ -152,16 +152,15 @@ Next, I previewed what Terraform would create  with `terraform plan`:
 
 After this, I created the resources (typing yes when prompted) with `terraform apply`: 
 
-
+<img width="875" height="306" alt="image" src="https://github.com/user-attachments/assets/6cdbc330-743f-430c-a306-ca707cdd4b4a" />
 
 I verified if the VM was running and the network exists with `virsh list --all` and `virsh net-list --all`. 
 
-
+<img width="531" height="189" alt="image" src="https://github.com/user-attachments/assets/5a4b9fa3-c3f7-40e2-81bc-5c1da6d040ef" />
 
 Lastly, I tore down all of the resources when done with `terraform destroy`:
 
-
-
+<img width="890" height="273" alt="image" src="https://github.com/user-attachments/assets/afed28c0-00e8-4a5e-a5cd-2df67f372151" />
 
 > this replaces the entire module 1 KVM workflow: network definition, storage pool setup, disk image creation, and VM provisioning!
 
