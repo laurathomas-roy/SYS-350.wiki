@@ -5,3 +5,4 @@ Welcome to the SYS-350 wiki!
 * [[Terraform]]
 * [[Lab01]]
 * [[Lab02]]
+* [[Lab03]]
