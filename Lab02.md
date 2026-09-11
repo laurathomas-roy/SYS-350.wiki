@@ -1,4 +1,4 @@
-# [Module 2: Enterprise Virtualization](https://research.cyfidant.com/sys350//module2-lecture.html)
+# [Module 2: Introduction to Terraform](https://research.cyfidant.com/sys350//module2-lecture.html)
 
 ## Manual Infrastructure
 
