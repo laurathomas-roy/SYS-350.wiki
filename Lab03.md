@@ -226,7 +226,7 @@ Now, I will add variables. These will allow me to customize the VM without editi
 
 I next added the `libvirt-volume` resource block to `main.tf`. This will download the base image into the images storage pool:
 
-<img width="525" height="763" alt="image" src="https://github.com/user-attachments/assets/836c7fd9-5a8e-41be-b4f4-c874d9e96de9" />
+<img width="505" height="624" alt="image" src="https://github.com/user-attachments/assets/7bf7a3ea-cded-4b73-908e-158f22375916" />
 
 #### Adding the Domain
 
