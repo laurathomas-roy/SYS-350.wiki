@@ -264,21 +264,15 @@ Time to test! I ran the following commands:
 <img width="752" height="331" alt="image" src="https://github.com/user-attachments/assets/d9673eeb-9b55-4f0e-8c93-03cc372fb352" />
 
 
-> Find the VNC port
+> Find the VNC port and the VM's IP address
 
-virsh vncdisplay lthomasroy-dc1
-
->  Find the VM's IP address
-
-virsh domifaddr lautathomasroy-dc1
-
-# HELPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+<img width="602" height="137" alt="image" src="https://github.com/user-attachments/assets/e0a9f560-41c6-4c01-91e2-90fc98218079" />
 
 ### Accessing the VM
 
-To access my new Windows VM, I have two choices:
-- **VNC** — Run `virsh vncdisplay lthomasroy-dc1` to get the display number, then connect a VNC client to `localhost:N` where N is the port number (5900 + display). This gives you the full desktop for initial setup.
-- **RDP** — Once the VM is running, connect with any Remote Desktop client to the VM's IP on port 3389. Find the IP with `virsh domifaddr lthomasroy-dc1`. The default credentials are `Administrator` / `redacted`.
+To access my new Windows VM, I navigated to Cockpit and viewed it via VNC:
+
+<img width="637" height="354" alt="image" src="https://github.com/user-attachments/assets/3aa43495-d05d-468e-8e51-1c62dd45cfb0" />
 
 ## Switching VM Images
 
