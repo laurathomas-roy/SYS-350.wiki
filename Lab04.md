@@ -74,19 +74,19 @@ Before creating my Terraform file, I first tried running the LAMP stack:
 
 > builds and starts containers
 
-<img width="837" height="156" alt="image" src="https://github.com/user-attachments/assets/d400f74f-3304-4348-9bf7-8d37e0c56edc" />
+<img width="837" height="156" alt="image" src="https://github.com/user-attachments/assets/610e0d7f-1d31-4e6d-a9b0-28a27e1244da" />
 
 > checks container status (running!)
 
-<img width="838" height="343" alt="image" src="https://github.com/user-attachments/assets/a06f145a-1ec7-4c35-b6af-f33d99623329" />
+<img width="838" height="343" alt="image" src="https://github.com/user-attachments/assets/93c1a048-b6d4-48c3-86f7-003f2b5b36dd" />
 
 > view logs
 
-<img width="867" height="90" alt="image" src="https://github.com/user-attachments/assets/9beb2df2-4ff6-47cf-b3ad-c0ae1ab62578" />
+<img width="867" height="90" alt="image" src="https://github.com/user-attachments/assets/b7859823-0501-4161-8cf9-36406dcae562" />
 
 > tests the application
 
-<img width="776" height="186" alt="image" src="https://github.com/user-attachments/assets/19579958-d9b6-4c25-8cd5-1c1700a0bb32" />
+<img width="776" height="186" alt="image" src="https://github.com/user-attachments/assets/2add55d4-ce85-4e41-b25c-a99249579c9d" />
 
 > tears down when done!
 
@@ -102,7 +102,7 @@ The `kreuzwerker/docker` provider manages Docker resources through the Docker AP
 
 I am starting with my `main.tf` file and the provider block:
 
-<img width="450" height="333" alt="image" src="https://github.com/user-attachments/assets/cc19f79b-b89f-4412-a37b-eef0b920f0f0" />
+<img width="450" height="333" alt="image" src="https://github.com/user-attachments/assets/50059675-cbdb-472a-b7a7-de81ce53f92b" />
 
 #### Adding Resources to main.tf
 
@@ -115,7 +115,7 @@ networks:
   lamp-network:
 ```
 
-<img width="530" height="101" alt="image" src="https://github.com/user-attachments/assets/cc7a6f61-51d9-41e2-8607-d01f234c23a9" />
+<img width="530" height="101" alt="image" src="https://github.com/user-attachments/assets/d04f8494-31db-41d5-b234-c9d1fe77458c" />
 
 ###### Adding the volume
 
@@ -124,7 +124,7 @@ volumes:
   db_data:
 ```
 
-<img width="450" height="79" alt="image" src="https://github.com/user-attachments/assets/203b4c9a-384d-425c-be51-cb4117145e58" />
+<img width="450" height="79" alt="image" src="https://github.com/user-attachments/assets/c7f20f15-b412-44c5-9502-d275286d50ca" />
 
 ###### Adding the MySQL Image
 
@@ -133,7 +133,7 @@ db:
   image: mysql:8.0
 ```
 
-<img width="394" height="76" alt="image" src="https://github.com/user-attachments/assets/ce0b94ba-5ec9-496a-99e5-800f284a17fd" />
+<img width="394" height="76" alt="image" src="https://github.com/user-attachments/assets/ae4514dd-8221-4e04-9cb5-012f27f39728" />
 
 ###### Adding the MySQL Container
 
@@ -152,7 +152,7 @@ db:
     - lamp-network
 ```
 
-<img width="685" height="584" alt="image" src="https://github.com/user-attachments/assets/0e371677-40e3-4615-899f-8349eca4806e" />
+<img width="685" height="584" alt="image" src="https://github.com/user-attachments/assets/2684c13c-0ca9-4f7c-b823-0cf91164f546" />
 
 ###### Adding the PHP Image (build)
 
@@ -163,13 +163,13 @@ web:
     dockerfile: Dockerfile
 ```
 
-<img width="536" height="167" alt="image" src="https://github.com/user-attachments/assets/9bb9c70d-f34f-4e67-afbe-4040624684f6" />
+<img width="536" height="167" alt="image" src="https://github.com/user-attachments/assets/c0e4f897-9e48-4f8e-a4b6-0f0bb4b56490" />
 
 ###### Adding the Web Container
 
 The web container maps ports, mounts the source code, and connects to the db:
 
-<img width="631" height="630" alt="image" src="https://github.com/user-attachments/assets/f87d916d-d6da-4b56-8ff1-52e96e43b8e5" />
+<img width="631" height="630" alt="image" src="https://github.com/user-attachments/assets/15a00582-32af-454a-850c-9067c3fa2e84" />
 
 ## Variables and Student Isolation
 
@@ -300,43 +300,43 @@ web_count    = 1
 
 The last file I need to create is `outputs.tf`. This file will allow Terraform to tell me all the URLs after deployment:
 
-<img width="524" height="329" alt="image" src="https://github.com/user-attachments/assets/d3748201-965a-4fde-bd4a-bdfbbb3d9642" />
+<img width="524" height="329" alt="image" src="https://github.com/user-attachments/assets/c8081e15-cade-42f0-af9f-42e17fdb958e" />
 
 ## Deploy and Verify
 
 Now, for the point to test it all! My final directory looks like this:
 
-<img width="645" height="311" alt="image" src="https://github.com/user-attachments/assets/6ec4b68b-8bc6-44a4-8d86-d6c0db3e72f8" />
+<img width="645" height="311" alt="image" src="https://github.com/user-attachments/assets/2afcb695-3e5e-47f7-9c1e-cff50b09d080" />
 
 #### Step One: Initialize
 
 From the project directory, I initialized via `terraform init`:
 
-<img width="833" height="262" alt="image" src="https://github.com/user-attachments/assets/b9e3d63e-59d2-4690-8500-fe24ed8a6eac" />
+<img width="833" height="262" alt="image" src="https://github.com/user-attachments/assets/8f604fa6-4767-4bfd-925c-754f81f53f71" />
 
 #### Step Two: Plan with One Container
 
-<img width="903" height="503" alt="image" src="https://github.com/user-attachments/assets/bce9935c-e85e-45dd-b295-9ce8375c3773" />
+<img width="903" height="503" alt="image" src="https://github.com/user-attachments/assets/1b6f4060-f2eb-4527-bb59-fc8ca5e371cc" />
 
 #### Step Three: Apply with One Container
 
 `sudo terraform apply`
 
-<img width="707" height="311" alt="image" src="https://github.com/user-attachments/assets/925cb5f0-8140-412d-b67e-5364b2893842" />
+<img width="707" height="311" alt="image" src="https://github.com/user-attachments/assets/51f0852c-bf12-48a5-b453-f3767ea8dfa6" />
 
 > Verify containers are running
 
-<img width="1221" height="181" alt="image" src="https://github.com/user-attachments/assets/37fa173b-e974-4292-a647-d6969c81ae43" />
+<img width="1221" height="181" alt="image" src="https://github.com/user-attachments/assets/43ba8766-97b1-45c7-ae8b-90373ee0479d" />
 
 > Test the application
 
-<img width="946" height="48" alt="image" src="https://github.com/user-attachments/assets/d74d9e55-3098-4e78-bdbf-36a4193a83d4" />
+<img width="946" height="48" alt="image" src="https://github.com/user-attachments/assets/65af6861-31f2-4406-8f9d-fefe4111dd74" />
 
 #### Step Four: Scale to 10
 
 The same process is done, but with the result of having 10 web containers. This is achieved by changing the variable in `terraform.tfvars` from 1 to 10 and re-applying. It will then automatically scale!
 
-<img width="1229" height="547" alt="image" src="https://github.com/user-attachments/assets/245adcb7-4fff-4bfd-b58c-fbcafff93c23" />
+<img width="1229" height="547" alt="image" src="https://github.com/user-attachments/assets/df181155-3254-49d8-b544-18c6acac9ffb" />
 
 #### Step Five: Tear Down
 
