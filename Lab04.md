@@ -69,7 +69,8 @@ networks:
 
 Before creating my Terraform file, I first tried running the LAMP stack:
 
-<img width="833" height="336" alt="image" src="https://github.com/user-attachments/assets/defee8bf-a2f8-46ab-8675-83de37f6e325" />
+<img width="833" height="336" alt="image" src="https://github.com/user-attachments/assets/178d7c44-aec9-41f9-948e-0ab7a7d6a515" />
+
 
 > builds and starts containers
 
