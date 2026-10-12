@@ -7,3 +7,4 @@ Welcome to the SYS-350 wiki!
 * [[Lab02]]
 * [[Lab03]]
 * [[Lab04]]
+* [[Lab05]]
