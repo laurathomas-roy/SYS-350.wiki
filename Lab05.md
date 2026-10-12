@@ -41,3 +41,25 @@ Before my first apply, I created my `.gitignore` in the project directory to kee
 
 This will commit `main.tf`, `cloud-init-server.yaml`, and `README.md`. I will not commit `terraform.tfvars` or any state file.
 
+### Initializing the Project
+
+Now. I will initialize my project! 
+
+<img width="679" height="235" alt="image" src="https://github.com/user-attachments/assets/956ddd53-2c03-403f-8835-8016b80ed588" />
+
+<img width="667" height="46" alt="image" src="https://github.com/user-attachments/assets/0e5e0b46-8e94-4ed8-8545-9da259370bc5" />
+
+## Variables and the Control Panel
+
+### The services Variable
+
+Each key in `services` is a short name, such as `gitea` or `wordpress`. These containers will be built as `lthomasroy-<key>`. The `network` field names a segment, not a full network name. It will be built as `lthomasroy-<network>-net`. Below shows the `services` variable being added to `main.tf`:
+
+<img width="765" height="288" alt="image" src="https://github.com/user-attachments/assets/f046166d-2c19-4eaf-a03c-f677fbbf5179" />
+
+### The vms Variable
+
+Each key in `vms` is a full domain name, which will be prefixed with my student name in `tfvars`. The `os` field selects an OS profile from `locals`. Memory and vCPU are optional overrides. Below shows the `vms` variable and the OS validation block being added to `main.tf`:
+
+<img width="774" height="316" alt="image" src="https://github.com/user-attachments/assets/fde7b534-2c0b-4366-b6c5-b7bd2b10148f" />
+
