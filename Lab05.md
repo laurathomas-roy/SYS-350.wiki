@@ -289,3 +289,46 @@ Before running everything, I added outputs to the bottom of `main.tf`:
 
 Time for the apply!!
 
+<img width="677" height="561" alt="image" src="https://github.com/user-attachments/assets/f305dcf7-3c9a-4a68-b84f-df79333136c0" />
+
+<img width="569" height="801" alt="image" src="https://github.com/user-attachments/assets/130d16e6-3c86-4997-9568-bdcd418fd189" />
+
+## Verification Checklist
+
+Check all Docker services are up, prefixed with my student name:
+
+<img width="1327" height="342" alt="image" src="https://github.com/user-attachments/assets/4cddce42-f649-450e-8b9b-63711531059f" />
+
+Check there are three bridge networks: devops, internal, and web:
+
+<img width="870" height="89" alt="image" src="https://github.com/user-attachments/assets/1e36532d-309c-4ffc-88b3-1a01301efc62" />
+
+Check Gitea login page:
+
+<img width="496" height="248" alt="image" src="https://github.com/user-attachments/assets/0dd67d0d-0a57-41f9-9415-313d0858d8b1" />
+
+Check Wordpress:
+
+<img width="889" height="526" alt="image" src="https://github.com/user-attachments/assets/7cf3b76a-a4ab-4276-b4f4-c91c9950c47f" />
+
+Check that there is a cross-network block between devops container and web container:
+
+<img width="883" height="92" alt="image" src="https://github.com/user-attachments/assets/1a32d827-ca4f-4215-a636-be1621526f5b" />
+
+Check for three KVM domains, running or shut off:
+
+<img width="636" height="110" alt="image" src="https://github.com/user-attachments/assets/8241ae21-0845-464c-b936-13fcb7e54343" />
+
+Check that `lthomasroy-corp-lan` is active:
+
+<img width="672" height="98" alt="image" src="https://github.com/user-attachments/assets/2432608b-34cb-4e9a-85f2-96494ebe0480" />
+
+IPs in my octet:
+
+<img width="882" height="95" alt="image" src="https://github.com/user-attachments/assets/e82bf0c7-1c49-4869-86b5-d4692e80c5da" />
+
+------------- NEED WINDOWS VMs ---------------
+
+Check state of networks, containers, volumes, domains, and cloud-init disks:
+
+<img width="669" height="396" alt="image" src="https://github.com/user-attachments/assets/fbe28ecb-48f1-416c-9192-71758d653983" />
