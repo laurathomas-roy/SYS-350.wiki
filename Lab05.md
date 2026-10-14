@@ -325,10 +325,11 @@ Check that `lthomasroy-corp-lan` is active:
 
 IPs in my octet:
 
-<img width="882" height="95" alt="image" src="https://github.com/user-attachments/assets/e82bf0c7-1c49-4869-86b5-d4692e80c5da" />
-
-------------- NEED WINDOWS VMs ---------------
+<img width="884" height="292" alt="image" src="https://github.com/user-attachments/assets/41f7b734-fea3-4ee4-98ad-07d39a83061e" />
 
 Check state of networks, containers, volumes, domains, and cloud-init disks:
 
 <img width="669" height="396" alt="image" src="https://github.com/user-attachments/assets/fbe28ecb-48f1-416c-9192-71758d653983" />
+
+Lastly, pinging between VMs:
+
