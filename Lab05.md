@@ -333,3 +333,10 @@ Check state of networks, containers, volumes, domains, and cloud-init disks:
 
 Lastly, pinging between VMs:
 
+<img width="630" height="492" alt="image" src="https://github.com/user-attachments/assets/f6c07ce2-8041-4230-a526-93ac982499e4" />
+
+<img width="609" height="545" alt="image" src="https://github.com/user-attachments/assets/d8bb6a4b-480c-4c73-9ecc-7a8ed2880f7e" />
+
+> for some reason, I cannot ping to certain VMs from each VM. I am, however to connect to all three in some way.
+
+**this concludes my work for this module!!**
