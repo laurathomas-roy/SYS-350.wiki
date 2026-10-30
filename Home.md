@@ -8,4 +8,4 @@ Welcome to the SYS-350 wiki!
 * [[Lab03]]
 * [[Lab04]]
 * [[Lab05]]
-* [[Lab06]]
+* [[Module 8: Local AWS with floci]]
