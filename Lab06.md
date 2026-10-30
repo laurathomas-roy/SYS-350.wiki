@@ -1,5 +1,7 @@
 # Module 8: Local AWS with floci
 
+[code for this lab](https://github.com/laurathomas-roy/SYS-350/tree/master/mod8)
+
 Knowing how to work with and utilize AWS is an incredibly valuable skill to have, and is currently in high demand. However, having the ability to learn these skills can have barriers:
 
 - Running RDS, Lambda, and S3 in a test environment can be **expensive**
