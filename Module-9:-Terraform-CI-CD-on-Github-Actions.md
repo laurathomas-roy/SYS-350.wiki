@@ -231,6 +231,17 @@ As of right now, the workflow contains seven steps, stopping at plan. I an now g
 
 At the current moment, the Lambda build package occurs after the Apply task. Pushing this as it is returns the following error:
 
+<img width="584" height="269" alt="image" src="https://github.com/user-attachments/assets/bd1f48d3-b282-4036-bf41-93c6bc516fd0" />
+
+Now, to fix it. I added the following to `cicd.yml`:
+
+<img width="337" height="149" alt="image" src="https://github.com/user-attachments/assets/0047a33f-86b2-404e-86cb-f3ad49cb193e" />
+
+<img width="581" height="173" alt="image" src="https://github.com/user-attachments/assets/4ae235fd-14f8-4a88-acc1-af65a19b3a67" />
+
+The last part of the loop is to destroy our terraform job via `cicd.yml`:
+
+<img width="470" height="65" alt="image" src="https://github.com/user-attachments/assets/951e73fa-e6be-4f81-b7dc-9f3c18fa4178" />
 
 
 
