@@ -251,9 +251,18 @@ In my terminal, I ran the following commands to branch off of `cicd-floci`, edit
 
 <img width="735" height="472" alt="image" src="https://github.com/user-attachments/assets/904edfef-1593-41f1-8ecd-abc70be5facd" />
 
+From here, I was able to create a pull request:
+
+<img width="885" height="686" alt="image" src="https://github.com/user-attachments/assets/b25610a5-5627-4e80-9946-a8bf961982a3" />
+
+A few moments later, the checks passed!
+
+<img width="547" height="322" alt="image" src="https://github.com/user-attachments/assets/a2d35a0a-f397-4d32-9989-a6f1cbd9d213" />
+
+Following this, I merged into `cicd-floci`.
 
 **this concludes my work for this lab.**
 
 ## Reflection
 
-- 
+- I learned a lot from this lab about utilizing Github into my Terraform workflow. It was incredibly useful to see the failures, as it helped me understand what errors mean what and how to fix them. I ran into another error on my own with the destroy not working because of the bucket not being empty, and I was able to do research on how to force empty the bucket for deletion.
