@@ -189,6 +189,49 @@ The reason I can see it on the `cicd-floci` branch and not the `master` branch i
 
 ### Time to break it!
 
+In my `main.tf` file, I changed the formatting on one line to say `bucket="${var.student_name}-course-website"` and stripped the leading spaces from the line. 
+
+<img width="466" height="260" alt="image" src="https://github.com/user-attachments/assets/526206cb-61c1-497d-b3e2-daf9a1398483" />
+
+Then, I fixed it using `terraform fmt` and I was able to see the green run!
+
+<img width="428" height="408" alt="image" src="https://github.com/user-attachments/assets/8249d339-20c9-4135-8d59-2ed883833707" />
+
+> note: I had to change my other .tf files in the repo to .txt files, as the repo was looking at all of my files every push, resulting in a false failure. After this change, my tests that are supposed to be green are green:)
+
+Breaking it again to validate, I changed an instance of `var.student_name` to `var.student_nam`. I was able to find the error in validation:
+
+<img width="465" height="346" alt="image" src="https://github.com/user-attachments/assets/2c4ac04f-9757-4e52-bc69-87f41dd0210a" />
+
+## floci in the Pipeline and Plan
+
+In my `cicd.yml` file, I appended the Start floci and Plan steps after the Validate configuration:
+
+<img width="647" height="354" alt="image" src="https://github.com/user-attachments/assets/22283f07-50fc-42d5-96aa-2a956dda7e74" />
+
+Committing and pushing, it comes back green!
+
+<img width="427" height="192" alt="image" src="https://github.com/user-attachments/assets/be14e175-ca4a-4cc8-8ce8-abc47c628353" />
+
+### Breaking it again
+
+On `main.tf`, I deleted one of the lines from the provider block (I just commented it out). Reading the plan step after pushing, I can see the error in the Plan:
+
+<img width="362" height="84" alt="image" src="https://github.com/user-attachments/assets/22037b58-401e-454f-8b5c-8318135b12c3" />
+
+<img width="469" height="253" alt="image" src="https://github.com/user-attachments/assets/6579990e-9ecd-4439-97d4-1282f2945be8" />
+
+## Apply and Verify
+
+As of right now, the workflow contains seven steps, stopping at plan. I an now going to implement the steps that will deploy and check the deployment, finishing the job with destroy. I appended the following four steps to `cicd.yml`:
+
+<img width="984" height="370" alt="image" src="https://github.com/user-attachments/assets/3e1e5945-59bb-4e78-bc5d-ef7ac2497f0e" />
+
+### Breaking it (third time)
+
+At the current moment, the Lambda build package occurs after the Apply task. Pushing this as it is returns the following error:
+
+
 
 
 **this concludes my work for this lab.**
