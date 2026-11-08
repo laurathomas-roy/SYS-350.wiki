@@ -243,6 +243,13 @@ The last part of the loop is to destroy our terraform job via `cicd.yml`:
 
 <img width="470" height="65" alt="image" src="https://github.com/user-attachments/assets/951e73fa-e6be-4f81-b7dc-9f3c18fa4178" />
 
+<img width="768" height="411" alt="image" src="https://github.com/user-attachments/assets/2f3f90bf-49ca-4be4-92a8-9eb9566daec6" />
+
+## Pull Requests and Gating
+
+In my terminal, I ran the following commands to branch off of `cicd-floci`, edit the paragraph text on the index page, pushing the branch, and opening a pull request:
+
+<img width="735" height="472" alt="image" src="https://github.com/user-attachments/assets/904edfef-1593-41f1-8ecd-abc70be5facd" />
 
 
 **this concludes my work for this lab.**
