@@ -1,6 +1,6 @@
 # Module 9: Terraform CI CD on Github Actions
 
-[code for this lab](https://github.com/laurathomas-roy/SYS-350/tree/master/mod9)
+[code for this lab](https://github.com/laurathomas-roy/SYS-350/tree/cicd-floci)
 
 ## CI/CD for Terraform
 
