@@ -10,3 +10,4 @@ Welcome to the SYS-350 wiki!
 * [[Module 5: Enterprise Build with Terraform]]
 * [[Module 8: Local AWS with floci]]
 * [[Module 9: Terraform CI/CD on Github Actions]]
+* [[Module 10: CI/CD Local]]
